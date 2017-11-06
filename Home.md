@@ -1,6 +1,3 @@
-#Tecnologias
-
-[[Java 8]]
-[[JSF]]
-[[CDI]]
-[[HIBERNATE]]
+[[TECNOLOGIA]]
+[[DÚVIDAS]]
+[[FUNCIONALIDADES]]
