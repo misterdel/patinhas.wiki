@@ -1,4 +1,4 @@
-**## Manter Usuários**
+**## Funcionalidade**
 
 > Deve-se realizar as seguintes funcionalidades Consulta, Cadastro, Edição e Exclusão de usuários no projeto patinhas.
 
