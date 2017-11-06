@@ -4,4 +4,8 @@
 
 * Consultar usuário
 
-  O utilizador selecciona "Usuário" no menu e é redirecionado a consulta de usuário.
+  Deve ser possível realizar a consulta por: Nome e data de nascimento. Não sendo obrigatório informar os filtros.
+  O resultado deve apresentar em uma tabela com no máximo 10 resultados, a tabela deve conter uma paginação para verificar
+  os outros resultados.
+
+  * Cadastrar usuário
