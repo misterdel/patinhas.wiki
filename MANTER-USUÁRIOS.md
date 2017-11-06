@@ -8,4 +8,6 @@
   O resultado deve apresentar em uma tabela com no máximo 10 resultados, a tabela deve conter uma paginação para verificar
   os outros resultados.
 
-  * Cadastrar usuário
+* Consultar usuário
+
+ Deve ser possível registrar usuário com as seguintes informações: 
